@@ -1,0 +1,433 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "create": "Create",
+    "add": "Add",
+    "error": "Error",
+    "hide": "▲ Hide",
+    "showPositions": "▼ Items",
+    "quantity": "Qty",
+    "price": "Price",
+    "units": {
+      "pcs": "pcs."
+    },
+    "currency": "UZS"
+  },
+  "status": {
+    "pending": "Pending",
+    "in_progress": "In Progress",
+    "completed": "Completed"
+  },
+  "stages": {
+    "frame": "Frame",
+    "springs": "Springs / Mechanisms",
+    "sewing": "Sewing",
+    "foam": "Foam",
+    "upholstery": "Upholstery"
+  },
+  "specializations": {
+    "frame": "Framer",
+    "springs": "Spring Maker / Mechanic",
+    "sewing": "Seamstress",
+    "foam": "Foam Cutter",
+    "upholstery": "Upholsterer",
+    "none": "No Specialization",
+    "any": "General (for all)"
+  },
+  "dashboard": {
+    "title": "Workshop Overview",
+    "materials_total": "Materials in Stock",
+    "low_stock": "Low Stock",
+    "products": "Products",
+    "productions": "Productions"
+  },
+  "months": {
+    "January": "January",
+    "February": "February",
+    "March": "March",
+    "April": "April",
+    "May": "May",
+    "June": "June",
+    "July": "July",
+    "August": "August",
+    "September": "September",
+    "October": "October",
+    "November": "November",
+    "December": "December"
+  },
+  "worker": {
+    "layout": {
+      "role": "Workshop Worker",
+      "menu": {
+        "dashboard": "Home",
+        "tasks": "Products",
+        "calendar": "Calendar"
+      },
+      "buttons": {
+        "logout": "Logout"
+      }
+    },
+    "home": {
+      "roleLabel": "Role:",
+      "roleValue": "Workshop Worker",
+      "specializationLabel": "Specialization:"
+    },
+    "dashboard": {
+      "greeting": "Welcome, {{name}}!",
+      "subtitle": "Your production tasks",
+      "stats": {
+        "pending": "Pending",
+        "inProgress": "In Progress",
+        "completed": "Completed",
+        "completed_month": "Completed this month",
+        "total_admin": "Total completed"
+      },
+      "section": {
+        "pending": "⏳ Waiting to start",
+        "inProgress": "🔨 Currently in progress",
+        "completed": "✅ Completed"
+      },
+      "modal": {
+        "title": "Complete: {{stage}}",
+        "description": "Enter the amount of materials to write off",
+        "noMaterials": "No materials to write off",
+        "stock": "In stock:",
+        "norm": "Norm:"
+      },
+      "empty": {
+        "noTasks": "No assigned tasks"
+      },
+      "buttons": {
+        "start": "▶ Start stage",
+        "starting": "Starting...",
+        "complete": "✅ Complete stage",
+        "completing": "Completing...",
+        "cancel": "Cancel",
+        "logout": "Logout"
+      }
+    },
+    "tasks": {
+      "title": "My Products",
+      "section": {
+        "active": "Active tasks",
+        "completed": "Completed"
+      },
+      "modal": {
+        "title": "Complete: {{stage}}",
+        "product": "Product",
+        "noMaterials": "No materials to write off",
+        "stock": "Stock:",
+        "norm": "Norm:"
+      },
+      "empty": {
+        "noTasks": "No assigned tasks"
+      },
+      "buttons": {
+        "start": "▶ Start stage",
+        "starting": "Starting...",
+        "complete": "✅ Complete stage",
+        "completing": "Completing...",
+        "cancel": "Cancel"
+      }
+    },
+    "calendar": {
+      "title": "Production Calendar",
+      "noTasks": "No scheduled tasks"
+    }
+  },
+  "admin": {
+    "layout": {
+      "role": "Administrator",
+      "menu": {
+        "dashboard": "Home",
+        "materials": "Materials",
+        "products": "Products",
+        "productions": "Production",
+        "contracts": "Contracts",
+        "supply": "Supply",
+        "persons": "Employees",
+        "reports": "Reports"
+      },
+      "buttons": {
+        "logout": "Logout"
+      }
+    },
+    "dashboard": {
+      "stats": {
+        "materials": "Materials in stock",
+        "lowStock": "Low stock",
+        "products": "Products",
+        "productions": "Productions",
+        "active": "Active productions",
+        "contracts": "Contracts",
+        "persons": "Employees",
+        "requests": "Purchase requests"
+      },
+      "recent": {
+        "title": "Recent Productions",
+        "table": {
+          "product": "Product",
+          "client": "Client",
+          "date": "Date",
+          "status": "Status"
+        }
+      },
+      "lowStock": {
+        "title": "Materials running out",
+        "allGood": "All materials are sufficient"
+      },
+      "empty": "No data"
+    },
+    "contracts": {
+      "title": "Contracts",
+      "buttons": {
+        "newContract": "+ New Contract",
+        "downloadPdf": "Download PDF Contract",
+        "startProduction": "Start Production",
+        "addItem": "+ Add Item"
+      },
+      "form": {
+        "newTitle": "New Contract",
+        "editTitle": "Edit Contract",
+        "clientName": "Client Full Name",
+        "phone": "Phone",
+        "address": "Address",
+        "selectProduct": "— Product —"
+      },
+      "table": {
+        "product": "Product",
+        "quantity": "Qty",
+        "price": "Price",
+        "productionDate": "Production Date",
+        "status": "Status",
+        "actions": "Actions",
+        "noItems": "No items"
+      },
+      "address": {
+        "errorEmpty": "Enter address",
+        "errorCheck": "Address verification error",
+        "checking": "Checking...",
+        "check": "Verify"
+      },
+      "confirm": {
+        "deleteContract": "Delete contract?",
+        "deleteItem": "Delete item?"
+      },
+      "alert": {
+        "productionStarted": "✅ Production for \"{{product}}\" started!"
+      },
+      "empty": "No contracts yet"
+    },
+    "materials": {
+      "title": "Materials in Stock",
+      "buttons": {
+        "add": "+ Add Material"
+      },
+      "form": {
+        "name": "Name",
+        "unit": "Unit (kg, m², pcs)",
+        "quantity": "Quantity",
+        "pricePerUnit": "Price per unit",
+        "minQuantity": "Min. stock",
+        "specialization": "Specialization (belongs to)"
+      },
+      "specialization": {
+        "any": "General (for all)"
+      },
+      "table": {
+        "name": "Name",
+        "unit": "Unit",
+        "quantity": "Quantity",
+        "price": "Price per unit",
+        "actions": "Actions",
+        "minQuantity": "Minimum quantity",
+        "specialization": "Specialization"
+      },
+      "confirm": {
+        "delete": "Delete material?"
+      },
+      "empty": "No materials yet"
+    },
+    "persons": {
+      "title": "Workshop Employees",
+      "buttons": {
+        "add": "+ Add Employee"
+      },
+      "form": {
+        "newTitle": "New Employee",
+        "editTitle": "Edit",
+        "fullName": "Full Name",
+        "phone": "Phone",
+        "specialization": "Specialization"
+      },
+      "confirm": {
+        "delete": "Delete employee?"
+      },
+      "empty": "No employees yet"
+    },
+    "productions": {
+      "title": "Production",
+      "buttons": {
+        "new": "+ Start Production",
+        "create": "Start",
+        "showStages": "▼ Stages",
+        "complete": "✅ Complete",
+        "completing": "Completing...",
+        "addStage": "+ Assign Stage"
+      },
+      "form": {
+        "newTitle": "New Production",
+        "product": "Product",
+        "selectProduct": "— Select Product —",
+        "contract": "Contract (optional)",
+        "noContract": "— No Contract —",
+        "selectStage": "— Stage —",
+        "selectWorker": "— Worker —",
+        "order": "Order"
+      },
+      "table": {
+        "stage": "Stage",
+        "worker": "Worker",
+        "status": "Status",
+        "actions": "Actions"
+      },
+      "confirm": {
+        "complete": "Complete production? Materials will be written off from stock.",
+        "delete": "Delete production?",
+        "deleteStage": "Delete this stage?"
+      },
+      "alert": {
+        "completed": "✅ Production completed, materials written off!",
+        "insufficientMaterials": "❌ Insufficient materials:",
+        "error": "Error completing production"
+      },
+      "empty": "No productions yet"
+    },
+    "products": {
+      "title": "Products",
+      "stagesTitle": "🛠 Assembly Stages (Routing Map)",
+      "materialsTitle": "📦 Product Materials",
+      "stageEmpty": "Stages are not configured (Frame will be created by default)",
+      "selectStage": "— Select Stage —",
+      "addStage": "+ Add Stage",
+      "order": "Order",
+      "stageUse": "Stage of use",
+      "forWhichStage": "— For which stage? —",
+      "bindMaterial": "+ Bind Material",
+      "buttons": {
+        "add": "+ Add Product",
+        "create": "Create Product",
+        "showMaterials": "▼ Materials",
+        "remove": "Remove"
+      },
+      "form": {
+        "newTitle": "New Product",
+        "editTitle": "Edit Product",
+        "name": "Product Name",
+        "namePlaceholder": "Milan Sofa, Classic Kitchen...",
+        "price": "Selling Price (UZS)",
+        "selectMaterial": "— Select Material —"
+      },
+      "table": {
+        "material": "Material",
+        "quantity": "Qty per 1 product",
+        "actions": "Actions",
+        "noMaterials": "No materials added"
+      },
+      "confirm": {
+        "delete": "Delete product? All linked materials will also be deleted."
+      },
+      "alert": {
+        "noProductId": "Error: Product ID is not defined"
+      },
+      "empty": "No products yet"
+    },
+    "reports": {
+      "title": "Reports",
+      "tabs": {
+        "materials": "📦 Material Movements",
+        "profit": "💰 Product Profit",
+        "contracts": "📋 Contract Statistics",
+        "salaries": "💳 Salaries"
+      },
+      "salaries": {
+        "totalFund": "Total Paid Payroll",
+        "table": {
+          "worker": "Employee",
+          "specialization": "Specialization",
+          "completedProducts": "Completed Products",
+          "totalEarned": "Total Earned"
+        }
+      },
+      "materials": {
+        "writeOffs": "Write-offs",
+        "supplies": "Supplies",
+        "totalTransactions": "Total Transactions",
+        "supply": "+ Supply",
+        "writeOff": "- Write-off",
+        "table": {
+          "date": "Date",
+          "material": "Material",
+          "type": "Type",
+          "quantity": "Quantity",
+          "comment": "Comment"
+        }
+      },
+      "profit": {
+        "productsProduced": "Products Produced",
+        "totalRevenue": "Total Revenue (100%)",
+        "netProfit": "Net Profit (10%)",
+        "table": {
+          "product": "Product",
+          "price": "Selling Price",
+          "count": "Qty",
+          "revenue": "Revenue (100%)",
+          "labor": "Payroll (45%)",
+          "expenses": "Expenses (45%)",
+          "netProfit": "Profit (10%)"
+        }
+      },
+      "contracts": {
+        "totalContracts": "Total Contracts",
+        "itemsOrdered": "Items Ordered",
+        "totalAmount": "Total Amount",
+        "table": {
+          "client": "Client",
+          "phone": "Phone",
+          "date": "Date",
+          "items": "Items",
+          "amount": "Amount"
+        }
+      },
+      "empty": "No data"
+    },
+    "supply": {
+      "title": "Material Supplies",
+      "buttons": {
+        "new": "+ New Supply",
+        "submit": "Accept Supply"
+      },
+      "form": {
+        "title": "Accept Supply",
+        "material": "Material",
+        "selectMaterial": "— Select Material —",
+        "stock": "(in stock: {{quantity}} {{unit}})",
+        "quantity": "Quantity",
+        "quantityPlaceholder": "Enter quantity",
+        "comment": "Comment (supplier, invoice)",
+        "commentPlaceholder": "Supplier Ahmadov, invoice #123"
+      },
+      "table": {
+        "date": "Date",
+        "material": "Material",
+        "quantity": "Quantity",
+        "comment": "Comment"
+      },
+      "empty": "No supplies yet"
+    }
+  }
+}
